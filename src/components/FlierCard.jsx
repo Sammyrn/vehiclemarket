@@ -10,7 +10,7 @@ export default function FlierCard({ vehicle: v, row = false }) {
   return (
     <article className={`card ${row ? "card-row" : ""}`}>
       <Link to={to} className="card-img" aria-label={`View ${v.title}`}>
-        <img src={imageSrc} alt={`${v.title} image`} loading="lazy" />
+        <img src={`https://res.cloudinary.com/dnha45nch/image/upload/v1795885149/${imageSrc}`} alt={`${v.title} image`} loading="lazy" />
         {v.featured && <span className="tag tag-feat">Featured</span>}
       </Link>
 

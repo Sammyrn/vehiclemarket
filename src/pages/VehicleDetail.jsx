@@ -62,7 +62,7 @@ export default function VehicleDetail() {
       <div className="detail">
         <div className="detail-main">
           <button className="detail-flier" onClick={() => setZoom(true)} aria-label="Enlarge vehicle image">
-            <img src={mainImage} alt={`${v.title} image`} />
+            <img src={`https://res.cloudinary.com/dnha45nch/image/upload/v1795885149/${mainImage}`} alt={`${v.title} image`} />
           </button>
 
           {gallery.length > 1 && (
@@ -75,7 +75,7 @@ export default function VehicleDetail() {
                   onClick={() => setActiveImage(index)}
                   aria-label={`Show image ${index + 1}`}
                 >
-                  <img src={image} alt={`${v.title} thumbnail ${index + 1}`} loading="lazy" />
+                  <img src={`https://res.cloudinary.com/dnha45nch/image/upload/v1795885149/${image}`} alt={`${v.title} thumbnail ${index + 1}`} loading="lazy" />
                 </button>
               ))}
             </div>
@@ -132,7 +132,7 @@ export default function VehicleDetail() {
 
       {zoom && (
         <div className="lightbox" onClick={() => setZoom(false)} role="dialog" aria-modal="true">
-          <img src={mainImage} alt={`${v.title} image enlarged`} />
+          <img src={`https://res.cloudinary.com/dnha45nch/image/upload/v1795885149/${mainImage}`} alt={`${v.title} image enlarged`} />
           <button className="lightbox-close" aria-label="Close">×</button>
         </div>
       )}
